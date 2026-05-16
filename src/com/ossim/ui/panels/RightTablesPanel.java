@@ -168,7 +168,7 @@ public class RightTablesPanel extends JPanel {
 
             if (entries.isEmpty()) {
                 g2.setFont(Theme.MONO_SM);
-                g2.setColor(Theme.BORDER2);
+                g2.setColor(new Color(170, 170, 170));
                 g2.drawString("Run Step or Start to populate the timeline", paddingLeft + 6, H / 2);
                 g2.dispose();
                 return;
